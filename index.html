@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MSI App Mirror — Play Mobile Games on PC at Native Phone Speed</title>
+  <meta name="description" content="Download MSI App Mirror for Windows 10/11. Mirror your Android phone over USB ADB with Direct3D 11 + DXVA hardware decoding up to 240 FPS, pro FPS mouse-aim keymapping, macros, and MP4 recording." />
+  <meta property="og:title" content="MSI App Mirror — Native 240 FPS Android Gaming Mirror for Windows" />
+  <meta property="og:description" content="Zero emulator lag, zero VM anti-cheat bans. Play mobile games directly from your Android phone on PC with full FPS keymapping, UHID input, and DXVA hardware decoding." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/media/showcase-launcher.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="icon" href="assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Ambient radial glow -->
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <!-- STICKY TOP NAVIGATION -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand">
+        <img src="assets/icon.png" alt="MSI App Mirror icon" class="nav-logo" />
+        <span class="nav-title">MSI App Mirror</span>
+        <span class="version-pill" data-version-badge>v0.8.0 BETA</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#why-mirror">Why Mirror</a>
+        <a href="#features">Features</a>
+        <a href="#setup">Quick Setup</a>
+        <a href="#changelog">Release Notes</a>
+        <a href="#feedback">Beta Feedback</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://github.com/zousama-git/msi-app-mirror" target="_blank" rel="noopener noreferrer" class="nav-icon-btn" title="View on GitHub" aria-label="GitHub Repository">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+        </a>
+        <a href="https://github.com/zousama-git/msi-app-mirror/releases/latest" class="msi-grad-btn nav-dl-btn" data-download-cta>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M10 3v9.5M6.2 9.2L10 13l3.8-3.8M3.5 14.5v2h13v-2"/>
+          </svg>
+          <span>Download <span class="hide-xs">.exe</span></span>
+        </a>
+        <button class="nav-burger" id="navBurger" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-badge">
+            <span class="pulse-dot"></span>
+            <span id="heroReleaseStatus">v0.8.0 Testing Build Now Available &bull; Windows 10 / 11 (x64)</span>
+          </div>
+
+          <h1 class="hero-title">
+            Play Mobile Games on PC at <span class="text-gradient">Native Phone Speed.</span>
+          </h1>
+
+          <p class="hero-sub">
+            Skip heavy Android emulators. <strong>MSI App Mirror</strong> streams your real Android device over USB ADB using a native <strong>C++20 Direct3D 11 + DXVA</strong> engine—delivering up to <strong>240 FPS</strong>, pro FPS mouse-aim keymapping, UHID input, and 1-click MP4 recording.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="https://github.com/zousama-git/msi-app-mirror/releases/latest" class="msi-grad-btn hero-dl-btn" id="heroDownloadBtn" data-download-cta>
+              <svg class="win-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3 5.5l7.5-1.1v7.1H3V5.5zm8.5-1.2L21 3v8.5h-9.5V4.3zM3 12.5h7.5v7.1L3 18.5v-6zm8.5 0H21V21l-9.5-1.3v-7.2z"/>
+              </svg>
+              <span class="dl-btn-text">
+                <strong id="heroDownloadTitle">Download Installer (.exe)</strong>
+                <small id="heroDownloadMeta">v0.8.0 &bull; Windows 10/11 64-bit &bull; GitHub Release</small>
+              </span>
+            </a>
+
+            <a href="https://github.com/zousama-git/msi-app-mirror/releases" target="_blank" rel="noopener noreferrer" class="msi-outline-btn hero-sec-btn" id="heroReleasesLink">
+              <span>All Releases</span>
+              <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M5 13L13 5M7 5h6v6"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="smartscreen-note">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="10" cy="10" r="8"/>
+              <path d="M10 9v5M10 6.2h.01"/>
+            </svg>
+            <span><strong>Testing Build Note:</strong> Because the beta <code>.exe</code> installer is unsigned, Windows SmartScreen may prompt—click <em>More info &rarr; Run anyway</em>.</span>
+          </div>
+
+          <div class="hero-specs">
+            <div class="spec-chip"><span class="spec-val">240 FPS</span><span class="spec-lbl">Max Stream Rate</span></div>
+            <div class="spec-chip"><span class="spec-val">D3D11 + DXVA</span><span class="spec-lbl">Hardware Decode</span></div>
+            <div class="spec-chip"><span class="spec-val">UHID Input</span><span class="spec-lbl">Mouse &amp; Keyboard</span></div>
+            <div class="spec-chip"><span class="spec-val">Android 8+</span><span class="spec-lbl">USB Debugging</span></div>
+          </div>
+        </div>
+
+        <!-- INTERACTIVE APP WINDOW SHOWCASE -->
+        <div class="showcase-wrap">
+          <div class="app-frame">
+            <!-- Authentic MSI App Mirror Topbar Replica -->
+            <div class="app-frame-bar">
+              <div class="app-frame-brand">
+                <img src="assets/icon.png" alt="" />
+                <span>MSI App Mirror</span>
+                <span class="frame-ver" data-version-text>v0.8.0</span>
+              </div>
+              <div class="app-frame-nav" aria-hidden="true">
+                <span>&#8592;</span>
+                <span>&#8962;</span>
+                <span>&#9633;</span>
+              </div>
+              <div class="app-frame-controls" aria-hidden="true">
+                <span>&#9776;</span>
+                <span>&#8211;</span>
+                <span>&#9633;</span>
+                <span class="close-x">&times;</span>
+              </div>
+            </div>
+
+            <!-- Showcase Tabs -->
+            <div class="showcase-tabs" role="tablist" aria-label="App previews">
+              <button class="showcase-tab active" role="tab" aria-selected="true" data-media-tab="gameplay">
+                <span class="tab-dot rec"></span> Gameplay Video
+              </button>
+              <button class="showcase-tab" role="tab" aria-selected="false" data-media-tab="launcher">
+                Home &amp; Games
+              </button>
+              <button class="showcase-tab" role="tab" aria-selected="false" data-media-tab="controls">
+                Controls Editor
+              </button>
+              <button class="showcase-tab" role="tab" aria-selected="false" data-media-tab="settings">
+                Settings (11 Tabs)
+              </button>
+              <button class="showcase-tab" role="tab" aria-selected="false" data-media-tab="custom">
+                + Custom Slot
+              </button>
+            </div>
+
+            <!-- Media Viewport -->
+            <div class="showcase-stage">
+              <!-- Panel 1: Gameplay Video -->
+              <div class="media-panel active" data-media-panel="gameplay">
+                <div class="media-slot" data-slot-name="showcase-gameplay.mp4">
+                  <video id="showcaseVideo" controls muted loop playsinline preload="metadata" poster="assets/media/showcase-launcher.png">
+                    <source src="assets/media/showcase-gameplay.mp4" type="video/mp4" />
+                  </video>
+                  <div class="media-placeholder hidden">
+                    <div class="placeholder-icon">&#9654;</div>
+                    <div class="placeholder-title">Gameplay Video Slot</div>
+                    <div class="placeholder-sub">Drop <code>assets/media/showcase-gameplay.mp4</code> here to preview live gameplay.</div>
+                  </div>
+                </div>
+                <div class="media-caption">
+                  <span>Recorded directly inside MSI App Mirror's built-in MP4 Gameplay Recorder.</span>
+                </div>
+              </div>
+
+              <!-- Panel 2: Launcher -->
+              <div class="media-panel" data-media-panel="launcher">
+                <div class="media-slot" data-slot-name="showcase-launcher.png">
+                  <img src="assets/media/showcase-launcher.png" alt="MSI App Mirror v0.8.0 Home Games Dock and 15-tool sidebar" loading="lazy" class="zoomable-img" />
+                  <div class="media-placeholder hidden">
+                    <div class="placeholder-icon">&#128247;</div>
+                    <div class="placeholder-title">Home Launcher Screenshot</div>
+                    <div class="placeholder-sub">Drop <code>assets/media/showcase-launcher.png</code> here.</div>
+                  </div>
+                </div>
+                <div class="media-caption">
+                  <span>Automatic phone app discovery with instant launch, Full Mirror toggle, and live FPS HUD.</span>
+                  <button type="button" class="zoom-hint-btn" data-zoom-src="assets/media/showcase-launcher.png">Click image to zoom</button>
+                </div>
+              </div>
+
+              <!-- Panel 3: Controls Editor -->
+              <div class="media-panel" data-media-panel="controls">
+                <div class="media-slot" data-slot-name="showcase-controls.png">
+                  <img src="assets/media/showcase-controls.png" alt="MSI App Mirror FPS Controls Editor with Aim Zone and WASD" loading="lazy" class="zoomable-img" />
+                  <div class="media-placeholder hidden">
+                    <div class="placeholder-icon">&#127918;</div>
+                    <div class="placeholder-title">Controls Editor Screenshot</div>
+                    <div class="placeholder-sub">Drop <code>assets/media/showcase-controls.png</code> here.</div>
+                  </div>
+                </div>
+                <div class="media-caption">
+                  <span>Drag-and-drop WASD, Aim/Pan/Shoot zone, X/Y mouse sensitivity, and custom macro scripts.</span>
+                  <button type="button" class="zoom-hint-btn" data-zoom-src="assets/media/showcase-controls.png">Click image to zoom</button>
+                </div>
+              </div>
+
+              <!-- Panel 4: Settings -->
+              <div class="media-panel" data-media-panel="settings">
+                <div class="media-slot" data-slot-name="showcase-settings.png">
+                  <img src="assets/media/showcase-settings.png" alt="MSI App Mirror 11-tab Settings Modal with 240 FPS slider" loading="lazy" class="zoomable-img" />
+                  <div class="media-placeholder hidden">
+                    <div class="placeholder-icon">&#9881;</div>
+                    <div class="placeholder-title">Settings Modal Screenshot</div>
+                    <div class="placeholder-sub">Drop <code>assets/media/showcase-settings.png</code> here.</div>
+                  </div>
+                </div>
+                <div class="media-caption">
+                  <span>11-tab Settings suite: up to 240 FPS, H.264/H.265/AV1, UHID input, and device optimization.</span>
+                  <button type="button" class="zoom-hint-btn" data-zoom-src="assets/media/showcase-settings.png">Click image to zoom</button>
+                </div>
+              </div>
+
+              <!-- Panel 5: Custom Drop-In Placeholder -->
+              <div class="media-panel" data-media-panel="custom">
+                <div class="media-slot" data-slot-name="showcase-custom.png">
+                  <img src="assets/media/showcase-custom.png" alt="Custom MSI App Mirror showcase preview" loading="lazy" class="zoomable-img" />
+                  <div class="media-placeholder hidden">
+                    <div class="placeholder-icon">+</div>
+                    <div class="placeholder-title">Custom Showcase Slot Ready</div>
+                    <div class="placeholder-sub">Drop your own screenshot named <code>showcase-custom.png</code> into <code>assets/media/</code> to display it here automatically.</div>
+                  </div>
+                </div>
+                <div class="media-caption">
+                  <span>Reserved drop-in slot for your next test build screenshot or banner.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY MIRROR INSTEAD OF EMULATE? -->
+    <section class="section" id="why-mirror">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">BUILT FOR REAL HARDWARE</span>
+          <h2>Why Mirror Instead of Emulate?</h2>
+          <p>Traditional Android emulators virtualize an entire OS on your CPU and RAM. MSI App Mirror lets your phone do what it does best—while giving you PC controls and a big screen.</p>
+        </div>
+
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th class="col-msi">MSI App Mirror (USB ADB)</th>
+                <th>Traditional Android Emulators</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Anti-Cheat &amp; Account Safety</strong></td>
+                <td class="col-msi"><span class="badge-good">Safe</span> Runs natively on your real phone hardware—no VM detection or emulator bans.</td>
+                <td><span class="badge-bad">Risky</span> Flagged as an emulator; often restricted to emulator-only lobbies or banned.</td>
+              </tr>
+              <tr>
+                <td><strong>PC RAM &amp; CPU Footprint</strong></td>
+                <td class="col-msi"><span class="badge-good">~35 MB RAM</span> Hardware-accelerated DXVA GPU decode leaves your PC cool and fast.</td>
+                <td><span class="badge-bad">4–8 GB RAM</span> Heavy CPU virtualization (VT-x / Hyper-V conflicts &amp; fan noise).</td>
+              </tr>
+              <tr>
+                <td><strong>Frame Rate &amp; Input Latency</strong></td>
+                <td class="col-msi"><span class="badge-good">Up to 240 FPS</span> Direct USB H.264/H.265/AV1 stream with UHID kernel-level mouse &amp; keyboard.</td>
+                <td><span class="badge-bad">Stuttery</span> Translation overhead causes micro-stutters and frame pacing drops.</td>
+              </tr>
+              <tr>
+                <td><strong>Startup &amp; Game Library</strong></td>
+                <td class="col-msi"><span class="badge-good">Instant</span> Plug in USB and play your already-installed games and logins immediately.</td>
+                <td><span class="badge-bad">Slow</span> Long VM boot times and 10+ GB duplicate game downloads.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE FEATURES GRID -->
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">ENGINEERED IN C++20</span>
+          <h2>Everything You Need for Desktop Mobile Gaming</h2>
+          <p>Designed around a crisp, zero-bloat MSI gaming interface with 15 quick-access sidebar tools.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <rect x="3" y="4" width="18" height="13" rx="1.5"/>
+                <path d="M8 20h8M12 17v3M7 9l3 2.5L7 14M13 14h4"/>
+              </svg>
+            </div>
+            <h3>Direct3D 11 + DXVA Engine</h3>
+            <p>Zero-copy hardware video decoding supporting <strong>H.264, H.265, and AV1</strong> up to 3200p and 240 FPS with a live viewport FPS counter.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <circle cx="12" cy="12" r="8"/>
+                <circle cx="12" cy="12" r="2.5"/>
+                <path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>
+              </svg>
+            </div>
+            <h3>Pro FPS Controls Editor</h3>
+            <p>Drag-and-drop 6 widgets: <em>Tap spot</em>, <em>Repeated tap</em>, <em>D-pad</em>, <em>Aim, pan &amp; shoot</em> (X/Y sensitivity &amp; crosshairs), <em>Free look</em>, and <em>Script</em>.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <rect x="4" y="6" width="16" height="12" rx="1.5"/>
+                <path d="M8 10h1M11 10h2M15 10h1M8 14h8"/>
+              </svg>
+            </div>
+            <h3>UHID Hardware Input</h3>
+            <p>Kernel-level virtual HID mouse and keyboard forwarding over USB, with cursor lock, per-app profiles, and JSON scheme import/export.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M12 4a8 8 0 1 1-6.8 12.2"/>
+                <polygon points="10,8.5 16,12 10,15.5" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <h3>Macro Manager &amp; Scripts</h3>
+            <p>Record touch &amp; key sequences or write custom <code>tap</code>, <code>swipe</code>, <code>wait</code>, and <code>loop</code> scripts to automate repetitive in-game actions.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <rect x="3" y="6" width="13" height="12" rx="1.5"/>
+                <path d="M16 10l5-3v10l-5-3z"/>
+              </svg>
+            </div>
+            <h3>MP4 Recording &amp; PC Audio</h3>
+            <p>Capture gameplay directly to MP4 and take instant PNG screenshots, paired with low-latency <strong>Opus / AAC / FLAC</strong> audio streaming.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M4 16a8 8 0 1 1 16 0"/>
+                <path d="M12 13l-3.5-3"/>
+                <circle cx="12" cy="13" r="1.2" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <h3>Device Optimization &amp; Eco Mode</h3>
+            <p>Trim device RAM, close background apps, monitor battery &amp; temperature, enable Discord Rich Presence, or drop to 5 FPS Eco Mode when AFK.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-STEP QUICK SETUP & SYSTEM REQUIREMENTS -->
+    <section class="section" id="setup">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">PLUG &amp; PLAY IN 60 SECONDS</span>
+          <h2>3-Step Quick Setup Guide</h2>
+          <p>No root required. Just enable USB Debugging on your Android phone once and plug in your USB cable.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Enable USB Debugging</h3>
+            <p>On your Android phone, open <strong>Settings &rarr; About Phone</strong> and tap <strong>Build Number</strong> 7 times. Open <strong>Developer Options</strong> and turn on <strong>USB Debugging</strong>.</p>
+            <div class="step-tip">
+              <strong>Xiaomi / Poco / Redmi:</strong> Also enable <em>USB debugging (Security settings)</em> so mouse &amp; keyboard input can inject touches.
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Run the Windows Installer</h3>
+            <p>Download the <code>.exe</code> installer above and run it on Windows 10 or Windows 11 (64-bit). Launch <strong>MSI App Mirror</strong> from your Desktop or Start Menu.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Plug In USB &amp; Play</h3>
+            <p>Connect your phone with a USB data cable, tap <strong>Allow USB Debugging</strong> on your phone screen, and pick any game from the <strong>Games</strong> launcher.</p>
+          </div>
+        </div>
+
+        <div class="reqs-grid">
+          <div class="req-card">
+            <h4>Windows PC Requirements</h4>
+            <ul>
+              <li><strong>OS:</strong> Windows 10 or Windows 11 (64-bit)</li>
+              <li><strong>Graphics:</strong> DirectX 11 compatible GPU (Intel, NVIDIA, or AMD)</li>
+              <li><strong>Runtime:</strong> Microsoft Edge WebView2 (pre-installed on Win 11 / auto-handled)</li>
+              <li><strong>Port:</strong> USB 2.0 or USB 3.0 port + data cable</li>
+            </ul>
+          </div>
+          <div class="req-card">
+            <h4>Android Device Requirements</h4>
+            <ul>
+              <li><strong>OS:</strong> Android 8.0 (Oreo) or newer</li>
+              <li><strong>Recommended:</strong> Android 11+ for PC Audio Streaming &amp; Performance Mode</li>
+              <li><strong>Permissions:</strong> USB Debugging enabled in Developer Options</li>
+              <li><strong>Root:</strong> Not required</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RELEASE NOTES / CHANGELOG -->
+    <section class="section section-alt" id="changelog">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">TESTING MILESTONE</span>
+          <h2>Release Notes</h2>
+          <p>Current testing build shipped after completing the initial demo phase.</p>
+        </div>
+
+        <div class="changelog-card">
+          <div class="changelog-head">
+            <div class="changelog-ver">
+              <span class="version-pill">v0.8.0</span>
+              <span class="changelog-tag">Public Testing Release</span>
+            </div>
+            <span class="changelog-date" id="releaseDateText">Latest Testing Build</span>
+          </div>
+          <ul class="changelog-list">
+            <li><strong>Low-Latency C++20 Streaming Core:</strong> Direct3D 11 + Media Foundation DXVA hardware decoder with H.264, H.265, and AV1 support up to 240 FPS.</li>
+            <li><strong>Modular FPS Controls Editor:</strong> Drag-and-drop keymapper with Aim/Pan/Shoot zone, dual X/Y mouse sensitivity, custom crosshairs, Free Look, D-pad, and Script nodes.</li>
+            <li><strong>Home Games Dock &amp; App Discovery:</strong> Automatic Android app list &amp; icon sync (<code>AppListExporter</code>) with pinned Games view and Full Mirror mode.</li>
+            <li><strong>Built-in Macro Manager &amp; MP4 Recorder:</strong> Record/import/export JSON macros and capture gameplay MP4s &amp; PNG screenshots straight to disk.</li>
+            <li><strong>11-Tab Settings &amp; Persistent Profiles:</strong> Full control over bitrate, custom ADB resolution/DPI, audio codecs, keybinds, and per-game fullscreen/cursor rules.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- BETA TESTING & FEEDBACK HUB -->
+    <section class="section" id="feedback">
+      <div class="container">
+        <div class="feedback-card">
+          <div class="feedback-copy">
+            <span class="section-eyebrow">HELP SHAPE v1.0</span>
+            <h2>Testing Feedback &amp; Bug Reports</h2>
+            <p>MSI App Mirror is currently in active testing. If you hit a device quirk, FPS drop, or have a feature idea, send your feedback directly so it can be fixed before full release.</p>
+            <div class="feedback-checklist">
+              <span><strong>Helpful details to include:</strong></span>
+              <span>Phone model &amp; Android version &bull; Windows GPU &bull; Game tested &bull; FPS &amp; input feel</span>
+            </div>
+          </div>
+          <div class="feedback-actions">
+            <a href="#feedback" class="msi-grad-btn feedback-btn" id="feedbackCtaBtn">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M3 4.5h14v9.5H7.5L4 17v-3H3z"/>
+              </svg>
+              <span>Send Beta Feedback</span>
+            </a>
+            <span class="feedback-hint" id="feedbackStatusHint">Opens external feedback form / contact link</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/icon.png" alt="" />
+          <div>
+            <strong>MSI App Mirror</strong>
+            <span data-version-text>v0.8.0 Testing Build</span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="#why-mirror">Why Mirror</a>
+          <a href="#features">Features</a>
+          <a href="#setup">Quick Setup</a>
+          <a href="#changelog">Release Notes</a>
+          <a href="https://github.com/zousama-git/msi-app-mirror/releases/latest" data-download-cta>Download .exe</a>
+          <a href="https://github.com/zousama-git/msi-app-mirror" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+      <div class="footer-disclaimer">
+        MSI App Mirror is an independent software project and is not affiliated with, endorsed by, or sponsored by Micro-Star International Co., Ltd. (MSI). Android is a trademark of Google LLC.
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL FOR FULL-RESOLUTION SCREENSHOT INSPECTION -->
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview">&times;</button>
+    <img src="" alt="" id="lightboxImg" />
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="site-toast hidden" id="siteToast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
