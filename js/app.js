@@ -185,11 +185,7 @@ const SITE_CONFIG = {
       heroStatus.textContent = `${versionTag} ${release.prerelease ? "Testing" : "Latest"} Build Available \u2022 Windows 10 / 11 (x64)`;
     }
 
-    const heroTitle = $("heroDownloadTitle");
     const heroMeta = $("heroDownloadMeta");
-    if (heroTitle && exeAsset) {
-      heroTitle.textContent = `Download ${exeAsset.name}`;
-    }
     if (heroMeta) {
       const parts = [versionTag, "Windows 10/11 x64"];
       if (sizeText) parts.push(sizeText);
