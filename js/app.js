@@ -7,7 +7,7 @@ const SITE_CONFIG = {
   fallbackVersion: "v0.8.0",
   fallbackDownloadUrl: "https://github.com/zousama-git/msi-app-mirror/releases/latest",
   releasesPageUrl: "https://github.com/zousama-git/msi-app-mirror/releases",
-  feedbackUrl: "", // e.g. "https://forms.gle/your-form-id" or "mailto:you@example.com"
+  feedbackUrl: "https://forms.gle/GZf31AjRigmeLzdFA",
 };
 
 (function initMsiMirrorSite() {
