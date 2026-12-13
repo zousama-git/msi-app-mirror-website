@@ -287,7 +287,30 @@ code {
   max-width: 420px;
 }
 
-.neon-art-card {
+.hero-img {
+  width: 100%;
+  border-radius: 6px;
+  display: block;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.85);
+}
+
+.strip-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.zigzag-icon-img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  margin-bottom: 14px;
+  display: block;
+}
+
+.centered-icon-img {
+  margin: 0 auto 14px;
+}
   width: 100%;
   border-radius: 8px;
   background: radial-gradient(circle at 50% 50%, rgba(91, 80, 246, 0.14), rgba(0, 0, 0, 0.96) 72%);
