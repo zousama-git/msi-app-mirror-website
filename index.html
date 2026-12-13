@@ -8,51 +8,15 @@
   <meta property="og:title" content="MSI App Mirror — Seamless Gaming Between Mobile and PC" />
   <meta property="og:description" content="Zero emulator lag, zero VM anti-cheat bans. Play mobile games directly from your Android phone on PC with full FPS keymapping, UHID input, and DXVA hardware decoding." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="assets/media/showcase-launcher.png" />
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:image" content="assets/icon.png" />
   <meta name="theme-color" content="#000000" />
   <link rel="icon" href="assets/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" href="assets/icon.png" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <!-- MINIMAL STICKY TOP BAR -->
-  <header class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <a href="#top" class="nav-brand">
-        <img src="assets/icon.png" alt="MSI App Mirror" class="nav-logo" />
-        <span class="nav-title">MSI App Mirror</span>
-        <span class="version-pill" data-version-badge>v0.8.0 BETA</span>
-      </a>
-
-      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
-        <a href="#performance">Performance</a>
-        <a href="#fps">240 FPS</a>
-        <a href="#controls">Controls</a>
-        <a href="#setup">Setup</a>
-        <a href="#feedback">Feedback</a>
-      </nav>
-
-      <div class="nav-actions">
-        <a href="https://github.com/zousama-git/msi-app-mirror" target="_blank" rel="noopener noreferrer" class="nav-icon-btn" title="View on GitHub" aria-label="GitHub Repository">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-          </svg>
-        </a>
-        <a href="https://github.com/zousama-git/msi-app-mirror/releases/latest" class="msi-grad-btn nav-dl-btn" data-download-cta>
-          <span>Download</span>
-        </a>
-        <button class="nav-burger" id="navBurger" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M4 6h16M4 12h16M4 18h16"/>
-          </svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
   <main id="top">
-    <!-- HERO SECTION (Official MSI App Player Split Layout) -->
+    <!-- HERO SECTION (1:1 Official MSI App Player Split Layout) -->
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
@@ -60,88 +24,51 @@
           <h1 class="hero-brand-title">MSI App Mirror</h1>
           <p class="hero-tagline">Seamless gaming between Mobile and PC</p>
           <p class="hero-sub">
-            Stream your real Android phone over USB ADB with a native C++20 Direct3D 11 + DXVA engine—delivering up to 240 FPS, pro FPS mouse-aim keymapping, and zero emulator bans.
+            Stream your real Android device over USB ADB with a native C++20 Direct3D 11 + DXVA engine—delivering up to 240 FPS, pro FPS mouse-aim keymapping, and zero emulator bans.
           </p>
 
-          <div class="hero-cta-wrap">
-            <a href="https://github.com/zousama-git/msi-app-mirror/releases/latest" class="msi-grad-btn hero-dl-btn" id="heroDownloadBtn" data-download-cta>
-              <span id="heroDownloadTitle">Download</span>
-            </a>
-            <div class="hero-dl-meta" id="heroDownloadMeta">v0.8.0 Testing Build &bull; Windows 10/11 (x64) .exe</div>
-          </div>
-
-          <p class="smartscreen-hint">
-            Unsigned beta installer: if Windows SmartScreen prompts, click <em>More info &rarr; Run anyway</em>.
-          </p>
+          <a href="https://github.com/zousama-git/msi-app-mirror/releases/latest" class="msi-grad-btn hero-dl-btn" id="heroDownloadBtn" data-download-cta>
+            <span id="heroDownloadTitle">Download</span>
+          </a>
+          <div class="hero-dl-meta" id="heroDownloadMeta">v0.8.0 Testing Build &bull; Windows 10/11 (x64)</div>
         </div>
 
-        <div class="hero-visual">
-          <div class="neon-glow-frame">
-            <div class="app-frame">
-              <div class="app-frame-bar">
-                <div class="app-frame-brand">
-                  <img src="assets/icon.png" alt="" />
-                  <span>MSI App Mirror</span>
-                  <span class="frame-ver" data-version-text>v0.8.0</span>
-                </div>
-                <div class="showcase-tabs" role="tablist" aria-label="App previews">
-                  <button class="showcase-tab active" role="tab" aria-selected="true" data-media-tab="gameplay">Gameplay</button>
-                  <button class="showcase-tab" role="tab" aria-selected="false" data-media-tab="launcher">Launcher</button>
-                  <button class="showcase-tab" role="tab" aria-selected="false" data-media-tab="controls">Controls</button>
-                  <button class="showcase-tab" role="tab" aria-selected="false" data-media-tab="settings">Settings</button>
-                </div>
-              </div>
-
-              <div class="showcase-stage">
-                <div class="media-panel active" data-media-panel="gameplay">
-                  <div class="media-slot" data-slot-name="showcase-gameplay.mp4">
-                    <video id="showcaseVideo" controls muted loop playsinline preload="metadata" poster="assets/media/showcase-launcher.png">
-                      <source src="assets/media/showcase-gameplay.mp4" type="video/mp4" />
-                    </video>
-                    <div class="media-placeholder hidden">
-                      <div class="placeholder-title">Gameplay Video Slot</div>
-                      <div class="placeholder-sub">Drop <code>assets/media/showcase-gameplay.mp4</code></div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="media-panel" data-media-panel="launcher">
-                  <div class="media-slot" data-slot-name="showcase-launcher.png">
-                    <img src="assets/media/showcase-launcher.png" alt="MSI App Mirror Home Games Dock" loading="lazy" class="zoomable-img" />
-                    <div class="media-placeholder hidden">
-                      <div class="placeholder-title">Home Launcher Slot</div>
-                      <div class="placeholder-sub">Drop <code>assets/media/showcase-launcher.png</code></div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="media-panel" data-media-panel="controls">
-                  <div class="media-slot" data-slot-name="showcase-controls.png">
-                    <img src="assets/media/showcase-controls.png" alt="MSI App Mirror FPS Controls Editor" loading="lazy" class="zoomable-img" />
-                    <div class="media-placeholder hidden">
-                      <div class="placeholder-title">Controls Editor Slot</div>
-                      <div class="placeholder-sub">Drop <code>assets/media/showcase-controls.png</code></div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="media-panel" data-media-panel="settings">
-                  <div class="media-slot" data-slot-name="showcase-settings.png">
-                    <img src="assets/media/showcase-settings.png" alt="MSI App Mirror 11-Tab Settings" loading="lazy" class="zoomable-img" />
-                    <div class="media-placeholder hidden">
-                      <div class="placeholder-title">Settings Modal Slot</div>
-                      <div class="placeholder-sub">Drop <code>assets/media/showcase-settings.png</code></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="neon-art-card hero-art">
+            <svg viewBox="0 0 460 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="neonGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#EB2C43"/>
+                  <stop offset="50%" stop-color="#C837AB"/>
+                  <stop offset="100%" stop-color="#5B50F6"/>
+                </linearGradient>
+                <radialGradient id="heroGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#5B50F6" stop-opacity="0.38"/>
+                  <stop offset="55%" stop-color="#EB2C43" stop-opacity="0.18"/>
+                  <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <circle cx="230" cy="160" r="150" fill="url(#heroGlow)"/>
+              <!-- Desktop Monitor -->
+              <rect x="85" y="42" width="250" height="156" rx="6" fill="#07080D" stroke="url(#neonGrad)" stroke-width="2"/>
+              <rect x="97" y="54" width="226" height="132" rx="3" fill="#0D101A" stroke="#1E2230"/>
+              <path d="M185 198l-10 26h70l-10-26" stroke="url(#neonGrad)" stroke-width="1.6"/>
+              <line x1="160" y1="224" x2="260" y2="224" stroke="url(#neonGrad)" stroke-width="2"/>
+              <!-- Crosshair & HUD inside monitor -->
+              <circle cx="210" cy="120" r="26" stroke="#EB2C43" stroke-width="1.4" stroke-dasharray="5 4"/>
+              <circle cx="210" cy="120" r="4" fill="#EB2C43"/>
+              <text x="112" y="176" fill="#9EA4B0" font-size="11" font-family="Segoe UI, sans-serif" font-weight="700">240 FPS &bull; DXVA</text>
+              <!-- Android Phone -->
+              <rect x="304" y="128" width="84" height="148" rx="10" fill="#07080D" stroke="url(#neonGrad)" stroke-width="2"/>
+              <rect x="312" y="140" width="68" height="122" rx="4" fill="#0D101A" stroke="#1E2230"/>
+              <path d="M275 215 C288 215, 292 205, 304 205" stroke="url(#neonGrad)" stroke-width="2" stroke-dasharray="4 3"/>
+            </svg>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 5-ICON FEATURE STRIP (Matches Official MSI App Player Strip) -->
+    <!-- 5-ICON FEATURE STRIP -->
     <section class="icon-strip">
       <div class="container strip-grid">
         <a href="#performance" class="strip-item">
@@ -183,11 +110,25 @@
       </div>
     </section>
 
-    <!-- ZIG-ZAG SECTION 1: SUPERIOR PERFORMANCE -->
+    <!-- ZIG-ZAG 1: SUPERIOR PERFORMANCE -->
     <section class="zigzag-section" id="performance">
       <div class="container zigzag-grid">
-        <div class="zigzag-media">
-          <img src="assets/media/showcase-settings.png" alt="MSI App Mirror Performance and 240 FPS Settings" class="zigzag-img zoomable-img" loading="lazy" />
+        <div class="zigzag-media" aria-hidden="true">
+          <div class="neon-art-card">
+            <svg viewBox="0 0 400 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="chipGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#EB2C43"/>
+                  <stop offset="100%" stop-color="#5B50F6"/>
+                </linearGradient>
+              </defs>
+              <rect x="120" y="45" width="160" height="150" rx="12" fill="#090B12" stroke="url(#chipGrad)" stroke-width="2.2"/>
+              <rect x="145" y="70" width="110" height="100" rx="6" fill="#101320" stroke="#2D3245"/>
+              <path d="M150 20v25M180 20v25M220 20v25M250 20v25M150 195v25M180 195v25M220 195v25M250 195v25" stroke="url(#chipGrad)" stroke-width="2"/>
+              <path d="M95 85h25M95 120h25M95 155h25M280 85h25M280 120h25M280 155h25" stroke="url(#chipGrad)" stroke-width="2"/>
+              <text x="200" y="125" text-anchor="middle" fill="#F2F4F8" font-size="16" font-weight="800" font-family="Segoe UI, sans-serif">D3D11 + DXVA</text>
+            </svg>
+          </div>
         </div>
         <div class="zigzag-copy">
           <div class="zigzag-icon">
@@ -203,7 +144,7 @@
       </div>
     </section>
 
-    <!-- ZIG-ZAG SECTION 2: ULTRA HIGH FPS -->
+    <!-- ZIG-ZAG 2: ULTRA HIGH FPS -->
     <section class="zigzag-section" id="fps">
       <div class="container zigzag-grid zigzag-reverse">
         <div class="zigzag-copy">
@@ -217,13 +158,20 @@
           <p>Stream over USB ADB in H.264, H.265, or AV1 up to 3200p and 240 FPS. Pair with low-latency Opus/AAC/FLAC PC audio streaming and 1-click MP4 gameplay recording without dropping frames.</p>
           <div class="spec-highlight">Up to 240 FPS &nbsp; Low Latency</div>
         </div>
-        <div class="zigzag-media">
-          <img src="assets/media/showcase-launcher.png" alt="MSI App Mirror Games Launcher and Live FPS HUD" class="zigzag-img zoomable-img" loading="lazy" />
+        <div class="zigzag-media" aria-hidden="true">
+          <div class="neon-art-card">
+            <svg viewBox="0 0 400 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="200" y="112" text-anchor="middle" fill="url(#chipGrad)" font-size="54" font-weight="900" font-family="Segoe UI, sans-serif">240 FPS</text>
+              <rect x="70" y="142" width="260" height="10" rx="5" fill="#131622"/>
+              <rect x="70" y="142" width="225" height="10" rx="5" fill="url(#chipGrad)"/>
+              <text x="200" y="178" text-anchor="middle" fill="#9EA4B0" font-size="13" font-family="Segoe UI, sans-serif">H.264 / H.265 / AV1 &bull; USB ADB</text>
+            </svg>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- CENTERED SECTION: MIRROR LOCALLY (WHY MIRROR INSTEAD OF EMULATE) -->
+    <!-- CENTERED SECTION: MIRROR LOCALLY -->
     <section class="centered-section" id="native">
       <div class="container centered-inner">
         <div class="zigzag-icon centered-icon">
@@ -248,11 +196,21 @@
       </div>
     </section>
 
-    <!-- ZIG-ZAG SECTION 3: PRO FPS CONTROLS -->
+    <!-- ZIG-ZAG 3: PRO FPS CONTROLS -->
     <section class="zigzag-section" id="controls">
       <div class="container zigzag-grid">
-        <div class="zigzag-media">
-          <img src="assets/media/showcase-controls.png" alt="MSI App Mirror Controls Editor with Aim Zone and WASD" class="zigzag-img zoomable-img" loading="lazy" />
+        <div class="zigzag-media" aria-hidden="true">
+          <div class="neon-art-card">
+            <svg viewBox="0 0 400 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="90" y="40" width="220" height="160" rx="10" fill="#090B12" stroke="url(#chipGrad)" stroke-width="2"/>
+              <circle cx="145" cy="145" r="24" stroke="#EB2C43" stroke-width="1.8"/>
+              <text x="145" y="150" text-anchor="middle" fill="#F2F4F8" font-size="11" font-weight="700" font-family="Segoe UI, sans-serif">WASD</text>
+              <circle cx="245" cy="105" r="28" stroke="#5B50F6" stroke-width="1.8" stroke-dasharray="4 3"/>
+              <circle cx="245" cy="105" r="5" fill="#EB2C43"/>
+              <rect x="215" y="150" width="56" height="22" rx="4" fill="#141826" stroke="#EB2C43"/>
+              <text x="243" y="165" text-anchor="middle" fill="#F2F4F8" font-size="10" font-weight="700" font-family="Segoe UI, sans-serif">UHID</text>
+            </svg>
+          </div>
         </div>
         <div class="zigzag-copy">
           <div class="zigzag-icon">
@@ -269,7 +227,7 @@
       </div>
     </section>
 
-    <!-- GLOWING DIVIDER + QUICK SETUP & REQUIREMENTS (Matches Support Product Grid) -->
+    <!-- GLOWING DIVIDER + QUICK SETUP GRID -->
     <section class="support-section" id="setup">
       <div class="glow-divider" aria-hidden="true"></div>
       <div class="container">
@@ -297,7 +255,7 @@
       </div>
     </section>
 
-    <!-- RELEASE NOTES & BETA FEEDBACK -->
+    <!-- BOTTOM BRAND LOCKUP & CTA -->
     <section class="bottom-cta-section" id="feedback">
       <div class="container bottom-cta-inner">
         <div class="bottom-brand-lockup">
@@ -307,12 +265,12 @@
         </div>
 
         <p class="bottom-summary" id="releaseDateText">
-          <strong>v0.8.0 Testing Release:</strong> Includes C++20 D3D11 + DXVA streaming, 6-widget FPS Controls Editor, Home Games Dock, Macro Manager, MP4 Gameplay Recorder, and 11-tab Settings.
+          <strong>v0.8.0 Testing Release:</strong> Native C++20 D3D11 + DXVA streaming, 6-widget FPS Controls Editor, Home Games Dock, Macro Manager, MP4 Gameplay Recorder, and 11-tab Settings.
         </p>
 
         <div class="bottom-btn-row">
           <a href="https://github.com/zousama-git/msi-app-mirror/releases/latest" class="msi-grad-btn bottom-action-btn" data-download-cta>
-            Download Installer (.exe)
+            Download
           </a>
           <a href="#feedback" class="msi-grad-btn bottom-action-btn" id="feedbackCtaBtn">
             Send Beta Feedback
@@ -333,15 +291,7 @@
     </div>
   </footer>
 
-  <!-- LIGHTBOX -->
-  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
-    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview">&times;</button>
-    <img src="" alt="" id="lightboxImg" />
-  </div>
-
-  <!-- TOAST -->
   <div class="site-toast hidden" id="siteToast" role="status" aria-live="polite"></div>
-
   <script src="js/app.js"></script>
 </body>
 </html>
