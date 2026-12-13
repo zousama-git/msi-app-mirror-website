@@ -1083,15 +1083,17 @@ code {
   }
 }
 
-@media (max-width: 480px) {
-  .hide-xs {
+@media (max-width: 560px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .nav-brand .version-pill,
+  .nav-dl-btn {
     display: none;
   }
 
-  .hero-dl-btn {
-    width: 100%;
-  }
-
+  .hero-dl-btn,
   .hero-sec-btn {
     width: 100%;
   }
