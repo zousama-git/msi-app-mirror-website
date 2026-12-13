@@ -10,6 +10,7 @@
   --msi-red: #EB2C43;
   --msi-magenta: #C837AB;
   --msi-indigo: #5B50F6;
+  --msi-gradient: linear-gradient(90deg, #EB2C43, #C837AB, #5B50F6);
   --container-max: 1120px;
 }
 
@@ -523,6 +524,10 @@ code {
   font-weight: 700;
   line-height: 1.22;
   margin-bottom: 14px;
+  background: var(--msi-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .zigzag-copy p {
@@ -559,6 +564,10 @@ code {
   font-size: clamp(1.6rem, 2.7vw, 2.15rem);
   font-weight: 700;
   margin-bottom: 14px;
+  background: var(--msi-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .centered-section p {
@@ -604,8 +613,8 @@ code {
   width: 100%;
   height: 1px;
   margin-bottom: 64px;
-  background: linear-gradient(90deg, transparent 0%, rgba(235, 44, 67, 0.75) 50%, transparent 100%);
-  box-shadow: 0 0 18px rgba(235, 44, 67, 0.5);
+  background: linear-gradient(90deg, transparent 0%, #EB2C43 30%, #C837AB 50%, #5B50F6 70%, transparent 100%);
+  box-shadow: 0 0 18px rgba(200, 55, 171, 0.55);
 }
 
 .support-heading {
@@ -613,6 +622,10 @@ code {
   font-size: clamp(1.5rem, 2.5vw, 2rem);
   font-weight: 700;
   margin-bottom: 34px;
+  background: var(--msi-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .support-grid {
@@ -622,22 +635,28 @@ code {
 }
 
 .support-box {
-  background: var(--bg-box);
-  border: 1px solid var(--border-subtle);
+  background:
+    linear-gradient(var(--bg-box), var(--bg-box)) padding-box,
+    linear-gradient(135deg, rgba(235, 44, 67, 0.45), rgba(91, 80, 246, 0.45)) border-box;
+  border: 1px solid transparent;
   padding: 26px 22px;
   text-align: center;
-  transition: border-color 0.16s ease;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
 }
 
 .support-box:hover {
-  border-color: rgba(235, 44, 67, 0.55);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(200, 55, 171, 0.18);
 }
 
 .box-step {
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 800;
   letter-spacing: 1px;
-  color: var(--msi-red);
+  background: var(--msi-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
   margin-bottom: 8px;
 }
 
