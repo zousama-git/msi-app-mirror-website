@@ -763,8 +763,17 @@ code {
 }
 
 .footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   color: var(--text-primary);
   transition: color 0.14s ease;
+}
+
+.footer-links a svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
 }
 
 .footer-links a:hover {
